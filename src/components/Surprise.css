@@ -1,0 +1,38 @@
+.surprise-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.surprise-container h2 {
+  color: #1e3c72;
+}
+
+.surprise-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.surprise-buttons button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #00BFFF;
+  color: #ffffff;
+  font-size: 16px;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.surprise-buttons button:hover {
+  transform: scale(1.1);
+  background: #1e90ff;
+}

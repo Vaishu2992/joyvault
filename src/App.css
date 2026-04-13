@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(-45deg, #ddefff, #a6e3f7, #1e3c72, #2a5298);
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  display: flex;
+  flex-direction: column; /* stack items vertically */
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 50px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  width: 80%;
+  max-width: 500px;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #0f2027 ;
+  text-shadow: 2px 2px #fff;
+}
+
+input {
+  padding: 12px;
+  border: 2px solid #1f5d62;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 250px;
+  margin-bottom: 20px; /* space between input and button */
+}
+
+button {
+  padding: 12px 24px;
+  background: #ff4081;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.1);
+  background: #e91e63;
+}
+
+button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+p {
+  font-size: 18px;
+  margin-top: 10px;
+}
